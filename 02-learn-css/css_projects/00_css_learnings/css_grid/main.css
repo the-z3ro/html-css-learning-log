@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    /* background-color: #444; */
+}
+
+.container{
+    /* background-color: greenyellow; */
+    border: 5px solid black;
+    display: grid;
+    /* grid-template-rows:repeat(3, 50px);
+    grid-template-columns:repeat(5, 1fr); */
+
+    grid-template-rows: 100px 300px 100px;
+    grid-template-columns: minmax(100px, 3fr) 1fr;
+
+    grid-gap: 1em 2em;
+    /* grid-gap : row columns;  */
+    /* if you only give one value to grid gap then it will be applied to both rows and columns */
+
+    /* if any new extra item appears then we can set it's size and where it should go with these properties */
+    grid-auto-rows: 50px;
+
+    /* grid auto flow is like flex-direction  */
+    grid-auto-flow: row;
+
+
+
+    /* Importand property */
+
+    grid-template-areas:
+    'header header'
+    'main aside'
+    'footer footer'
+    ;
+}
+
+.item{
+    background-color: tomato;
+    border: 5px solid red;
+}
+
+.item-1{
+    grid-area: header;
+    /* grid-row-start: 1;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 4; */
+
+    /* grid-row: 1 / 3;    
+    grid-column: 1 / 4;     */
+/* 
+    grid-row: 1 / 3;
+    grid-column: 1 / 6 ; */
+}
+
+.item-2{
+    grid-area: main;
+    /* grid-area: row-start / col-start / row-end / col-end; */
+    /* grid-area: 3 / 1 / -1 / -1; */
+}
+
+.item-3{
+    grid-area:aside;
+    /* grid-area: 2 / 3 / 4 / 5;
+    z-index: 1; */
+}  
+
+.item-4{
+    grid-area: footer;
+}
+
