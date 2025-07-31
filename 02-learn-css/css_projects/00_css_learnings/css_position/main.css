@@ -1,0 +1,73 @@
+body {
+    height: 500vh;
+}
+.container{
+    position: relative;
+    margin: auto;
+    display: flex;
+    height: 60vh;
+    width: 60vw;
+    background-color: rgba(128, 128, 128, 0.503);
+}
+
+/* STATIC */
+/* Default is static position and it is positioned in the natural document flow (no top, bottom, left, or right adjustments are possible). */
+
+.box1{
+    /* ABSOLUTE */
+
+    /* absolute positioned element is removed from the page, it remains where it should be with the flow but other elements can't see it so they adjust accordingly. but when we give top, bottom, left or right property to the absolute element then it is positioned relative to its nearest positioned ancestor (one with relative, absolute, or sticky set). */
+
+    /* If no positioned ancestor is found, it is positioned relative to the <html> (viewport) */
+    position: absolute;
+    left: 0px;
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.box2{
+    /* RELATIVE */
+
+    /* Unlike absolute, relative remain in the flow of the document and it moves taking it's original position as reference */
+    position: relative;
+    left: 50px;
+    top: 50px;
+    height: 100px;
+    width: 100px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.box3{
+    /* FIXED */
+
+    /* Elements with the position of fixed are removed from the flow of the document just like the absolute. But it is always positioned relative to the viewport and doesn't move when the page is scrolled.*/
+    /* Commonly used for headers, footers, or "Back to Top" buttons. */
+
+    position: fixed;
+    left: 0px;
+    top: 50px;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.box4{
+    /* STICKY */
+    
+    /* The element toggles between relative and fixed positioning depending on the scroll position.
+Positioned relative to its nearest scrollable ancestor and remains "stuck" when a certain threshold (top, bottom) is reached. */
+    position: sticky;
+    top: 100px;
+    height: 100px;
+    width: 100px;
+    background-color: orange;
+    border: 2px solid black;
+    margin: 10px;
+}
