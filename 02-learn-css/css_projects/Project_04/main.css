@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: #EBD6FB;
+}
+
+.container {
+    height: 400px;
+    width: 600px;
+    background-color: black;
+    margin: 60px auto;
+}
+
+.box_container{
+    display: flex;
+}
+.box {
+    height: 100px;
+    width: 300px;
+    background-color: white;
+    opacity: .5;
+}
+
